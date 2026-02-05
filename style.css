@@ -1,0 +1,45 @@
+*{
+  margin:0%;
+  padding:0%;
+  box-sizing: border-box;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+}
+.main{
+    height: 100vh;
+    width: 100vw;
+    background-color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.board{
+   max-width: 80vw;
+    width: 500px;
+    height:  80vh;
+    box-shadow: 0 0 1px #559955,
+    0 0 2px #559955,
+    0 0 5px #559955,
+    0 0 10px #559955,
+    0 0 20px #559955,
+    0 0 30px #559955,
+    0 0 40px #559955,
+    0 0 50px #559955;;
+    background-color: #225522;
+    border-radius: 5px;
+    border: 5px solid #559955;
+    display: grid;
+    grid-template-rows: repeat(25,1fr);
+    grid-template-columns: repeat(25,1fr);
+}
+.food{
+   background-color: red;
+   border-radius: 50%;
+}
+
+.snake{
+    background-color: green;
+}
